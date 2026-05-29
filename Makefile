@@ -1,4 +1,4 @@
-PROJ=vine
+PROJ=vine_hiver
 PGPIDENT="Celery Security Team"
 PYTHON=python
 PYTEST=py.test
@@ -137,7 +137,7 @@ test:
 	$(PYTHON) setup.py test
 
 cov:
-	$(PYTEST) -x --cov=vine --cov-report=html
+	$(PYTEST) -x --cov=vine_hiver --cov-report=html
 
 build:
 	$(PYTHON) setup.py sdist bdist_wheel

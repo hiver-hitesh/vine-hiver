@@ -7,7 +7,7 @@ import sys
 import setuptools
 import setuptools.command.test
 
-NAME = 'vine'
+NAME = 'vine-hiver'
 
 # -*- Classifiers -*-
 
@@ -48,7 +48,7 @@ def add_doc(m):
 pats = {re_meta: add_default,
         re_doc: add_doc}
 here = os.path.abspath(os.path.dirname(__file__))
-with open(os.path.join(here, 'vine', '__init__.py')) as meta_fh:
+with open(os.path.join(here, 'vine_hiver', '__init__.py')) as meta_fh:
     meta = {}
     for line in meta_fh:
         if line.strip() == '# -eof meta-':
@@ -80,7 +80,7 @@ def reqs(f):
 if os.path.exists('README.rst'):
     long_description = codecs.open('README.rst', 'r', 'utf-8').read()
 else:
-    long_description = 'See https://pypi.org/project/vine/'
+    long_description = 'See https://pypi.org/project/vine-hiver/'
 
 # -*- Entry Points -*- #
 

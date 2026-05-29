@@ -44,7 +44,7 @@ class promise:
     Example:
     .. code-block:: python
 
-        from vine import promise, wrap
+        from vine_hiver import promise, wrap
 
         class Protocol:
 

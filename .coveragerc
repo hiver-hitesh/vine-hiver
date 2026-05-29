@@ -1,12 +1,12 @@
 [run]
 branch = 1
 cover_pylib = 0
-include=*vine/*
-omit = vine.tests.*
+include=*vine_hiver/*
+omit = vine_hiver.tests.*
 
 [report]
 omit =
     */python?.?/*
     */site-packages/*
     */pypy/*
-    *vine/five.py
+    *vine_hiver/five.py
